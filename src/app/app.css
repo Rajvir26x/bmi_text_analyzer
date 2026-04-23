@@ -1,0 +1,43 @@
+body {
+  background-color: #e5e5e5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* main container */
+h1 {
+  text-align: center;
+  color: black;
+}
+
+/* sections */
+h2 {
+  color: black;
+}
+
+/* inputs */
+input {
+  padding: 8px;
+  margin: 5px;
+  border: 2px solid red;
+  border-radius: 5px;
+}
+
+/* button */
+button {
+  padding: 8px 12px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+/* text output */
+p {
+  font-size: 16px;
+}

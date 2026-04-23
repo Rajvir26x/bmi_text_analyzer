@@ -1,0 +1,18 @@
+<h2>BMI Calculator</h2>
+
+<div>
+  <label>Weight (lbs):</label>
+  <input type="text" [(ngModel)]="weight" placeholder="Weight (lbs)" />
+
+  <br><br>
+
+  <label>Height:</label><br>
+  <input type="text" [(ngModel)]="feet" placeholder="Feet" />
+  <input type="text" [(ngModel)]="inches" placeholder="Inches" />
+
+  <br><br>
+
+  <button (click)="calculateBMI()">Calculate Your BMI</button>
+</div>
+
+<p>Your BMI: {{ bmi }}</p>

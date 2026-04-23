@@ -1,1 +1,37 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  background-color: #e5e5e5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* titles */
+h1 {
+  text-align: center;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+/* inputs */
+input {
+  padding: 8px;
+  margin: 5px;
+  border: 2px solid red;
+  border-radius: 5px;
+  background-color: white;
+}
+
+/* button */
+button {
+  padding: 8px 12px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333;
+}

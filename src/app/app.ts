@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { FormsModule } from '@angular/forms';
+
+import { TextAnalyzerComponent } from './text-analyzer/text-analyzer';
+import { BmiCalculatorComponent } from './bmi-calculator/bmi-calculator';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [RouterOutlet, FormsModule, TextAnalyzerComponent, BmiCalculatorComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
-export class App {
-  protected readonly title = signal('bmi_text_analyzer');
-}
+export class App {}
